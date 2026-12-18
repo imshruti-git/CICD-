@@ -17,8 +17,8 @@ jobs:
       - name: "Build Docker Image"
         run: |
           docker login -u shrutivaidya -p $DOCKERHUB_PAT
-          docker build -t shrutivaidya/CICD .
-          docker push shrutivaidya/CICD
+          docker build -t shrutivaidya/shruti-portfolio .
+          docker push shrutivaidya/shruti-portfolio
         env:
           DOCKERHUB_PAT: ${{ secrets.DOCKERHUB_PAT }}
 
@@ -40,6 +40,6 @@ jobs:
 
       - name: "Docker Pull and Restart Docker"
         run: |
-          ssh -t ubuntu@$SERVER_IP -i pem.pem 'docker pull shrutivaidya/CICD'
+          ssh -t ubuntu@$SERVER_IP -i pem.pem 'docker pull shrutivaidya/shruti-portfolio'
           ssh -t ubuntu@$SERVER_IP -i pem.pem 'docker stop mywebsite && docker rm mywebsite'
-          ssh -t ubuntu@$SERVER_IP -i pem.pem 'docker run --name mywebsite -p 80:80 -d shrutivaidya/CICD'
+          ssh -t ubuntu@$SERVER_IP -i pem.pem 'docker run --name mywebsite -p 80:80 -d shrutivaidya/shruti-portfolio'

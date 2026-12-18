@@ -1,124 +1,270 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Shruti Vaidya | Software Engineer</title>
-  <style>
-    :root { --ink: #1f2933; --muted: #5f6c7b; --accent: #0f766e; --bg: #f7f8f8; --card: #ffffff; --line: #e3e8e8; }
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    html { scroll-behavior: smooth; }
-    body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--ink); line-height: 1.6; }
-    .wrap { max-width: 900px; margin: 0 auto; padding: 0 20px; }
-    nav { background: var(--card); border-bottom: 1px solid var(--line); position: sticky; top: 0; }
-    nav .wrap { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px; padding-top: 14px; padding-bottom: 14px; }
-    nav a { color: var(--ink); text-decoration: none; margin-right: 16px; font-size: .95rem; }
-    nav a:hover, a:focus { color: var(--accent); }
-    header { padding: 72px 0 40px; }
-    h1 { font-size: 2.6rem; line-height: 1.2; }
-    .role { color: var(--accent); font-size: 1.2rem; font-weight: 600; margin: 8px 0 16px; }
-    header p { max-width: 620px; color: var(--muted); }
-    .button { display: inline-block; margin-top: 24px; padding: 10px 22px; background: var(--accent); color: #fff; border-radius: 6px; text-decoration: none; }
-    .button:hover, .button:focus { color: #fff; opacity: .9; }
-    section { padding: 40px 0; border-top: 1px solid var(--line); scroll-margin-top: 60px; }
-    h2 { margin-bottom: 20px; font-size: 1.5rem; }
-    h3 { font-size: 1.1rem; }
-    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
-    .card { background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 20px; }
-    .card p { color: var(--muted); margin: 8px 0; }
-    .tech { font-size: .85rem; color: var(--accent); font-weight: 600; }
-    .job { margin-bottom: 28px; }
-    .date { color: var(--muted); font-size: .9rem; margin-bottom: 6px; }
-    ul { padding-left: 20px; }
-    footer { text-align: center; padding: 24px; color: var(--muted); font-size: .9rem; border-top: 1px solid var(--line); }
-  </style>
-</head>
-<body>
-  <nav>
-    <div class="wrap">
-      <strong>Shruti Vaidya</strong>
-      <div>
-        <a href="#about">About</a>
-        <a href="#skills">Skills</a>
-        <a href="#experience">Experience</a>
-        <a href="#projects">Projects</a>
-        <a href="#contact">Contact</a>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shruti Vaidya | Software Engineer</title>
+    <style>
+      :root {
+        --ink: #1f2933;
+        --muted: #5f6c7b;
+        --accent: #0f766e;
+        --bg: #f7f8f8;
+        --card: #ffffff;
+        --line: #e3e8e8;
+      }
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+      html {
+        scroll-behavior: smooth;
+      }
+      body {
+        font-family:
+          system-ui,
+          -apple-system,
+          "Segoe UI",
+          Roboto,
+          sans-serif;
+        background: var(--bg);
+        color: var(--ink);
+        line-height: 1.6;
+      }
+      .wrap {
+        max-width: 900px;
+        margin: 0 auto;
+        padding: 0 20px;
+      }
+      nav {
+        background: var(--card);
+        border-bottom: 1px solid var(--line);
+        position: sticky;
+        top: 0;
+      }
+      nav .wrap {
+        display: flex;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        gap: 8px;
+        padding-top: 14px;
+        padding-bottom: 14px;
+      }
+      nav a {
+        color: var(--ink);
+        text-decoration: none;
+        margin-right: 16px;
+        font-size: 0.95rem;
+      }
+      nav a:hover,
+      a:focus {
+        color: var(--accent);
+      }
+      header {
+        padding: 72px 0 40px;
+      }
+      h1 {
+        font-size: 2.6rem;
+        line-height: 1.2;
+      }
+      .role {
+        color: var(--accent);
+        font-size: 1.2rem;
+        font-weight: 600;
+        margin: 8px 0 16px;
+      }
+      header p {
+        max-width: 620px;
+        color: var(--muted);
+      }
+      .button {
+        display: inline-block;
+        margin-top: 24px;
+        padding: 10px 22px;
+        background: var(--accent);
+        color: #fff;
+        border-radius: 6px;
+        text-decoration: none;
+      }
+      .button:hover,
+      .button:focus {
+        color: #fff;
+        opacity: 0.9;
+      }
+      section {
+        padding: 40px 0;
+        border-top: 1px solid var(--line);
+        scroll-margin-top: 60px;
+      }
+      h2 {
+        margin-bottom: 20px;
+        font-size: 1.5rem;
+      }
+      h3 {
+        font-size: 1.1rem;
+      }
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+        gap: 16px;
+      }
+      .card {
+        background: var(--card);
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        padding: 20px;
+      }
+      .card p {
+        color: var(--muted);
+        margin: 8px 0;
+      }
+      .tech {
+        font-size: 0.85rem;
+        color: var(--accent);
+        font-weight: 600;
+      }
+      .job {
+        margin-bottom: 28px;
+      }
+      .date {
+        color: var(--muted);
+        font-size: 0.9rem;
+        margin-bottom: 6px;
+      }
+      ul {
+        padding-left: 20px;
+      }
+      footer {
+        text-align: center;
+        padding: 24px;
+        color: var(--muted);
+        font-size: 0.9rem;
+        border-top: 1px solid var(--line);
+      }
+    </style>
+  </head>
+  <body>
+    <nav>
+      <div class="wrap">
+        <strong>Shruti Vaidya</strong>
+        <div>
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#experience">Experience</a>
+          <a href="#projects">Projects</a>
+          <a href="#contact">Contact</a>
+        </div>
       </div>
-    </div>
-  </nav>
+    </nav>
 
-  <main class="wrap">
-    <header>
-      <h1>Hi, I'm Shruti Vaidya</h1>
-      <p class="role">Software Engineer · 3 years of experience</p>
-      <p>I build reliable web applications and enjoy automating the path from code to production.</p>
-      <a class="button" href="#projects">View my projects</a>
-    </header>
+    <main class="wrap">
+      <header>
+        <h1>Hello!, I'm Shruti Vaidya</h1>
+        <p class="role">Software Engineer · 3 years of experience</p>
+        <p>
+          I build reliable web applications and enjoy automating the path from
+          code to production.
+        </p>
+        <a class="button" href="#projects">View my projects</a>
+      </header>
 
-    <section id="about">
-      <h2>About</h2>
-      <p>I am a software engineer based in Kathmandu, working across front end, back end and cloud. I care about readable code, testing and steady delivery.</p>
-    </section>
+      <section id="about">
+        <h2>About</h2>
+        <p>
+          I am a software engineer based in Kathmandu, working across front end,
+          back end and cloud. I care about readable code, testing and steady
+          delivery.
+        </p>
+      </section>
 
-    <section id="skills">
-      <h2>Skills</h2>
-      <div class="grid">
-        <div class="card"><h3>Languages</h3><p>JavaScript, TypeScript, Python, SQL</p></div>
-        <div class="card"><h3>Frameworks</h3><p>React, Node.js, Express, Django</p></div>
-        <div class="card"><h3>Cloud and DevOps</h3><p>AWS, Docker, GitHub Actions, SonarQube</p></div>
-        <div class="card"><h3>Databases</h3><p>PostgreSQL, MongoDB, Redis</p></div>
-      </div>
-    </section>
+      <section id="skills">
+        <h2>Skills</h2>
+        <div class="grid">
+          <div class="card">
+            <h3>Languages</h3>
+            <p>JavaScript, TypeScript, Python, SQL</p>
+          </div>
+          <div class="card">
+            <h3>Frameworks</h3>
+            <p>React, Node.js, Express, Django</p>
+          </div>
+          <div class="card">
+            <h3>Cloud and DevOps</h3>
+            <p>AWS, Docker, GitHub Actions, SonarQube</p>
+          </div>
+          <div class="card">
+            <h3>Databases</h3>
+            <p>PostgreSQL, MongoDB, Redis</p>
+          </div>
+        </div>
+      </section>
 
-    <section id="experience">
-      <h2>Experience</h2>
-      <div class="job">
-        <h3>Software Engineer, Himal Tech Solutions (demo)</h3>
-        <p class="date">January 2025 – Present</p>
-        <ul>
-          <li>Develop REST APIs and React dashboards for business clients.</li>
-          <li>Set up CI/CD pipelines that automate testing and deployment.</li>
-          <li>Review code and mentor interns.</li>
-        </ul>
-      </div>
-      <div class="job">
-        <h3>Junior Software Developer, Everest Digital Labs (demo)</h3>
-        <p class="date">January 2024 – December 2024</p>
-        <ul>
-          <li>Built responsive web pages and reusable UI components.</li>
-          <li>Fixed bugs and wrote unit tests for back-end services.</li>
-        </ul>
-      </div>
-    </section>
+      <section id="experience">
+        <h2>Experience</h2>
+        <div class="job">
+          <h3>Software Engineer, Himal Tech Solutions (demo)</h3>
+          <p class="date">January 2025 – Present</p>
+          <ul>
+            <li>
+              Develop REST APIs and React dashboards for business clients.
+            </li>
+            <li>
+              Set up CI/CD pipelines that automate testing and deployment.
+            </li>
+            <li>Review code and mentor interns.</li>
+          </ul>
+        </div>
+        <div class="job">
+          <h3>Junior Software Developer, Everest Digital Labs (demo)</h3>
+          <p class="date">January 2024 – December 2024</p>
+          <ul>
+            <li>Built responsive web pages and reusable UI components.</li>
+            <li>Fixed bugs and wrote unit tests for back-end services.</li>
+          </ul>
+        </div>
+      </section>
 
-    <section id="projects">
-      <h2>Projects</h2>
-      <div class="grid">
-        <article class="card">
-          <h3>Task Management App</h3>
-          <p>A team board with user roles, deadlines and live status updates.</p>
-          <span class="tech">React · Node.js · PostgreSQL</span>
-        </article>
-        <article class="card">
-          <h3>E-commerce API</h3>
-          <p>Product, cart and order service with token-based authentication.</p>
-          <span class="tech">Express · MongoDB · Redis</span>
-        </article>
-        <article class="card">
-          <h3>Cloud Deployment Pipeline</h3>
-          <p>Container builds, code analysis and automatic releases to a cloud server.</p>
-          <span class="tech">Docker · GitHub Actions · AWS</span>
-        </article>
-      </div>
-    </section>
+      <section id="projects">
+        <h2>Projects</h2>
+        <div class="grid">
+          <article class="card">
+            <h3>Task Management App</h3>
+            <p>
+              A team board with user roles, deadlines and live status updates.
+            </p>
+            <span class="tech">React · Node.js · PostgreSQL</span>
+          </article>
+          <article class="card">
+            <h3>E-commerce API</h3>
+            <p>
+              Product, cart and order service with token-based authentication.
+            </p>
+            <span class="tech">Express · MongoDB · Redis</span>
+          </article>
+          <article class="card">
+            <h3>Cloud Deployment Pipeline</h3>
+            <p>
+              Container builds, code analysis and automatic releases to a cloud
+              server.
+            </p>
+            <span class="tech">Docker · GitHub Actions · AWS</span>
+          </article>
+        </div>
+      </section>
 
-    <section id="contact">
-      <h2>Contact</h2>
-      <p>Email: <a href="mailto:shruti.vaidya@example.com">shruti.vaidya@example.com</a></p>
-      <p>Location: Kathmandu, Nepal</p>
-    </section>
-  </main>
+      <section id="contact">
+        <h2>Contact</h2>
+        <p>
+          Email:
+          <a href="mailto:shruti.vaidya@example.com"
+            >shruti.vaidya@example.com</a
+          >
+        </p>
+        <p>Location: Kathmandu, Nepal</p>
+      </section>
+    </main>
 
-  <footer>&copy; 2026 Shruti Vaidya · Demo portfolio</footer>
-</body>
+    <footer>&copy; 2026 Shruti Vaidya · Demo portfolio</footer>
+  </body>
 </html>
